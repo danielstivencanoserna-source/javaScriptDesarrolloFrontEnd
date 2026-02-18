@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Current Shift Admissions List</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<main class="w-full max-w-[430px] flex-1 flex flex-col px-4 py-4 space-y-6">
+
+    <!-- HEADER -->
+    <header class="px-2">
+        <h1 class="text-2xl font-bold tracking-tight">Hospital</h1>
+        <p class="text-slate-500 text-sm">
+            Miercoles, Feb 11 • 07:00 pm
+        </p>
+    </header>
+  
+    <!-- CARD TOTAL PACIENTES -->
+    <div class="bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700">
+        <span class="text-xs uppercase font-semibold tracking-widest text-slate-400 block mb-2">
+            Total Pacientes
+        </span>
+        <span id="totalPacientes" class="text-3xl font-bold text-blue-600">0</span>
+    </div>
+    
+
+    <!-- FORMULARIO REGISTRO -->
+    <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700 space-y-3">
+
+        <input 
+            id="inputPaciente"
+            type="text"
+            placeholder="Nombre del paciente"
+            class="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+
+        <button
+            id="btnRegistrar"
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition active:scale-95">
+            Registrar Paciente
+        </button>
+
+    </div>
+
+    <!-- LISTA DINÁMICA -->
+    <div class="flex-1 overflow-y-auto space-y-3">
+        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-1">
+            Admisiones recientes
+        </h2>
+
+        <div id="listaPacientes" class="space-y-3"></div>
+    </div>
+    <button
+            id="btnFinalizar"
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition active:scale-95">
+            Finalizar turno
+        </button>
+
+</main>
+
+<script src="./hospital.js"></script>
+
+</html>

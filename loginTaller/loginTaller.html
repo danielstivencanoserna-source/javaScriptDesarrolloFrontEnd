@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Profesional</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="./loginTaller.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <!-- Header -->
+            <div class="form-header">
+                <div class="logo-icon">
+                 <img src="./assent/monoar_cgi_artist-bmw-1313343_1280.jpg" alt="">
+                </div>
+                <h1>Crear Cuenta</h1>
+                <p>Taller MOTORBIKE</p>
+            </div>
+
+            <!-- Form -->
+            <form class="form" id="contactForm">
+                <!-- Nombre Completo -->
+                <div class="form-group">
+                    <label for="fullname">Nombre Completo</label>
+                    <div class="input-field">
+                        <span class="material-icons">person</span>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <div class="input-field">
+                        <span class="material-icons">mail</span>
+                        <input type="email" id="email" name="email"required>
+                    </div>
+                </div>
+
+                <!-- Contraseña -->
+                <div class="form-group">
+                    <label for="password">Contraseña</label>
+                    <div class="input-field">
+                        <span class="material-icons">lock</span>
+                        <input type="password" id="password" name="password" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <!-- Confirmar Contraseña -->
+                <div class="form-group">
+                    <label for="confirm-password">Confirmar Contraseña</label>
+                    <div class="input-field">
+                        <span class="material-icons">lock_outline</span>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Ingresar</button>
+                </div>
+            </form>
+             <!-- Footer -->
+                <div class="form-footer">
+                    <p>¿Ya tienes cuenta? <a href="#login">Inicia sesión aquí</a></p>
+                </div>
+        </div>
+    </div>
+
+    <script src="./loginTaller.js"></script>
+</body>
+</html>

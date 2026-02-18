@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="factura.css">
+    <title>Factura</title>
+</head>
+
+<body>
+    <!-- Formulario para generar factura con datos del cliente y producto -->
+    <form>
+        <!-- Datos de la factura -->
+        <label>Digite su numero de factura</label>
+        <input type="number" id="nf">
+
+        <!-- Datos del cliente -->
+        <label>Digite su numero de identificación</label>
+        <input type="number" id="idc">
+
+        <label>Digite el nombre del cliente</label>
+        <input type="text" id="nc">
+
+        <!-- Datos del producto -->
+        <label>Digite la cantidad del producto</label>
+        <input type="number" id="cant">
+
+        <label>Digite el valor unitario</label>
+        <input type="number" id="vu">
+
+        <label>Digite la descripción del producto</label>
+        <input type="text" id="dp" placeholder="Descripción">
+
+    </form>
+
+    <button type="button" onclick="factura()">Generar Factura</button>
+    <button type="button" onclick="limpiar()">Limpiar</button>
+
+<script src="./factura.js"></script>
+
+
+</body>
+
+</html>
+
+
+<!--Algoritmo sin_titulo
+definir nf, idc, cant, vu, subtotal Como Entero
+
+definir nc, dp Como Caracter
+definir iva, total Como Real
+Escribir "Digite Numero de Factura"
+Leer nf
+Escribir "Digite id de cliente"
+Leer idc
+Escribir "Digite nombres de cliente"
+Leer nc
+Escribir "cantidad producto"
+Leer cant
+Escribir "descripcion de producto"
+Leer dp
+Escribir "Digite valor unitario"
+Leer vu
+subtotal = vu * cant
+iva = subtotal * 0.19 //19/100 = 0.19
+total = subtotal + iva
+imprimir "*********************************************************"
+imprimir "# Factura: " , nf
+imprimir "*********************************************************"
+imprimir "Id cliente: " , idc
+imprimir "cliente: " , nc
+imprimir "*********************************************************"
+imprimir "cantidad: " , cant
+imprimir "Descripcion: " , dp
+imprimir "valor Unitario: $" , vu
+imprimir "Subtotal: $" , subtotal
+imprimir "*********************************************************"
+imprimir "iva: $" , iva
+imprimir "*********************************************************"
+imprimir "total a Pagar $: " , total
+imprimir "*********************************************************"
+FinAlgoritmo-->

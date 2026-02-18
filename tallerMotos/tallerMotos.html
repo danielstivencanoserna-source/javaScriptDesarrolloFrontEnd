@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Taller de Motos</title>
+    <link rel="stylesheet" href="./tallerMotos.css">
+</head>
+
+<body>
+<section class="contenedor">
+    <h2>Registro Taller de Motos</h2>
+
+    <!-- Input nombre del cliente -->
+    <label>Nombre del cliente:</label><br>
+    <input type="text" id="cliente"><br><br>
+
+    <!-- Select de productos -->
+    <label>Seleccione el producto:</label><br>
+    <select id="producto">
+        <option value="">-- Seleccione --</option>
+        <option value="Aceite">Aceite</option>
+        <option value="Bujía">Bujía</option>
+        <option value="Filtro de aire">Filtro de aire</option>
+        <option value="Llanta">Llanta</option>
+    </select><br><br>
+
+    <!-- Botones -->
+    <button onclick="registrarCliente()">Registrar Cliente</button>
+    <button onclick="cerrarJornada()">Cerrar Jornada</button>
+
+    <h3>Final de la jornada:</h3>
+    <ul id="lista"></ul>
+</section>
+    
+</body>
+<script src="./tallerMotos.js"></script>
+</html>

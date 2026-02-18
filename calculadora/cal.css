@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculadora {
+    background: #222;
+    padding: 40px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+.pantalla {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.numero {
+    background: #eee;
+}
+
+.operador {
+    background: #c71906;
+    color: white;
+}
+
+.igual {
+    background: #0965a1;
+    color: white;
+    grid-column: span 2;
+}
+
+.limpiar {
+    background: #10a4a4;
+    color: white;
+    grid-column: span 2;
+}

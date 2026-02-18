@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Student Grade Entry</title>
+    <link rel="stylesheet" href="../schoolForm/Notas.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</head>
+
+<body>
+    <div class="app">
+        <main class="card">
+
+            <!-- Perfil -->
+            <div class="profile">
+                <ion-icon class="profile-icon" name="person-circle-outline"></ion-icon>
+                <h2 class="profile-name">Daniel S</h2>
+                <p class="profile-subject">Matemáticas</p>
+            </div>
+
+            <!-- Calificaciones -->
+            <div class="grades">
+                <div class="grade-item">
+                    <label>Calificación 1 (33.33%)</label>
+                    <div class="input-group">
+                        <span class="material-icons">assignment</span>
+                        <input id="cal1" type="number" placeholder="0.00" step="0.1">
+                        
+                    </div>
+                </div>
+
+                <div class="grade-item">
+                    <label>Calificación 2 (33.33%)</label>
+                    <div class="input-group">
+                        <span class="material-icons">assignment</span>
+                        <input id="cal2" type="number" placeholder="0.00" step="0.1">
+                        
+                    </div>
+                </div>
+
+                <div class="grade-item">
+                    <label>Calificación 3 (33.33%)</label>
+                    <div class="input-group">
+                        <span class="material-icons">assignment</span>
+                        <input id="cal3" type="number" placeholder="0.00" step="0.1">
+                     
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promedio final -->
+            <div class="final-average">
+                <span class="final-label">Nota final</span>
+                <div class="final-value">
+                    <span class="number">______</span>
+                    
+                </div>
+            </div>
+
+            <!-- Botones -->
+            <div class="actions">
+                <button class="btn btn-edit">
+                    <span class="material-icons">edit</span>
+                    Edit Record
+                </button>
+                <button class="btn btn-delete">
+                    <span class="material-icons">delete_outline</span>
+                    Delete
+                </button>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <div class="footer">
+            <button class="btn btn-save" onclick="Calcular()">Calcular Nota
+            </button>
+        </div>
+    </div>
+    <script src="../schoolForm/Notas.js"></script>
+</body>
+</html>

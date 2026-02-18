@@ -1,0 +1,92 @@
+
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+/* Fondo general */
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Título */
+h2 {
+    font-weight: bold;
+    text-align: center;
+    color: #b2afaf;
+    margin-bottom: 20px;
+}
+
+/* Subtítulo */
+h3 {
+    margin-top: 20px;
+    color: #919191;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Inputs y select */
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Botones */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #ff3c00;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #cc2f00;
+    transform: scale(1.03);
+}
+
+/* Lista de resultados */
+ul {
+    margin-top: 15px;
+    padding: 15px;
+    background: #9c9c9c;
+    border-radius: 10px;
+    list-style: none;
+}
+
+ul li {
+    padding: 8px;
+    border-bottom: 1px solid #444;
+    color: #000000;
+    font-weight: 700;
+}
+
+ul li:last-child {
+    border-bottom: none;
+    font-weight: bold;
+    color: #039953;
+}

@@ -1,0 +1,149 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.app {
+    width: 380px;
+}
+
+/* Card principal */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Perfil */
+.profile {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.profile-icon {
+    font-size: 64px;
+    color: #2563eb;
+}
+
+.profile-name {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+.profile-subject {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Calificaciones */
+.grades {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.grade-item label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    color: #334155;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cbd5f5;
+    border-radius: 8px;
+    padding: 8px 10px;
+    gap: 8px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
+}
+
+.input-group .material-icons {
+    color: #2563eb;
+}
+
+.suffix {
+    color: #475569;
+}
+
+/* Promedio final */
+.final-average {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.final-label {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.final-value {
+    margin-top: 6px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Acciones */
+.actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-edit {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.btn-delete {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Footer */
+.footer {
+    margin-top: 12px;
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.btn-save {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Profesional</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="../condicionalForm/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <!-- Header -->
+            <div class="form-header">
+                <div class="logo-icon">
+                    <span class="material-icons">person_add</span>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <form class="form">
+                <!-- Nombre Completo -->
+                <div class="form-group">
+                    <label for="fullname">Username</label>
+                    <div class="input-field">
+                        <span class="material-icons">person</span>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                </div>
+                <!-- Edad -->
+                <div class="form-group">
+                    <label for="fullname">Age</label>
+                    <div class="input-field">
+                        <span class="material-icons">person</span>
+                        <input type="text" id="age" name="age" required>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary" onclick="validarEdad()">Registrarse</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="../condicionalForm/scriptCondicional.js"></script>
+</body>
+
+</html>
